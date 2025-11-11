@@ -1,0 +1,1 @@
+python pipeline.py --strategies CoT CoT-backward --model gpt-4o-mini --is_train 1 --data_path "path to data" --conf_check 1 --note "test_run" --enable_context --conf_threshold 0.7
