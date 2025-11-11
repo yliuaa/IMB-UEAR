@@ -5,8 +5,7 @@ This repository provides the code and data for our paper: Reasoning-Based Uncert
 ![dataset_spec](./figures/dataset.png)
 
 
-IMB-UEAR introduces a benchmark and a scalable annotator for*multidimensional media bias detection and annotation, spanning politics, enteertainment, job and education, sports, and healthcare across diverse media outlets.  
-Our annotator integrates two-way reasoning process with uncertainty estimation to jmprove label quality and cross-source consistency.
+IMB-UEAR introduces a benchmark and a scalable annotator for multidimensional media bias detection and annotation, spanning politics, enteertainment, job and education, sports, and healthcare across diverse media outlets. Our annotator integrates two-way reasoning process with uncertainty estimation to jmprove label quality and cross-source consistency.
 
 # Performance
 ![performance](./figures/performance.png)
